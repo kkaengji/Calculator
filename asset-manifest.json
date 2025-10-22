@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/Calculator/static/css/main.0c56ab42.css",
+    "main.js": "/Calculator/static/js/main.d7303aee.js",
+    "static/js/453.ca07578d.chunk.js": "/Calculator/static/js/453.ca07578d.chunk.js",
+    "static/media/material-icons-latin-400-normal.woff": "/Calculator/static/media/material-icons-latin-400-normal.ec276a3b4c1b27cdbab7.woff",
+    "static/media/material-icons-latin-400-normal.woff2": "/Calculator/static/media/material-icons-latin-400-normal.0c35d18bf06992036b69.woff2",
+    "index.html": "/Calculator/index.html",
+    "main.0c56ab42.css.map": "/Calculator/static/css/main.0c56ab42.css.map",
+    "main.d7303aee.js.map": "/Calculator/static/js/main.d7303aee.js.map",
+    "453.ca07578d.chunk.js.map": "/Calculator/static/js/453.ca07578d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c56ab42.css",
+    "static/js/main.d7303aee.js"
+  ]
+}
